@@ -1,4 +1,4 @@
 Collaboration Demo Project
 Version 1.1
 New Feature Added.
-Version 1.2 Added.
+Version 2.0 Added.
